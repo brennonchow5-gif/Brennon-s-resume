@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tennis Scratch Page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="nav-box">
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="app.html">Web App</a>
+    <a href="#video-section">Jump to Video</a>
+    <a href="#tableau-section">Jump to Tableau</a>
+  </div>
+
+  <div class="header-box">
+    <h1 id="top">Why Tennis Matters to Me</h1>
+    <p>
+      Tennis has shaped the way I think, compete, and grow. It has taught me discipline, resilience,
+      confidence, and the importance of staying focused under pressure. The sport has helped me become
+      stronger mentally and physically while also giving me opportunities to lead and serve others.
+    </p>
+  </div>
+
+  <div class="content-box">
+    <h2>Tennis Goals and Priorities</h2>
+    <ol>
+      <li>
+        What I want from tennis
+        <ul>
+          <li>Compete at the highest level possible</li>
+          <li>Keep improving mentally and physically</li>
+          <li>Represent my team, coaches, and family well</li>
+        </ul>
+      </li>
+      <li>
+        What tennis has taught me
+        <ul>
+          <li>Discipline</li>
+          <li>Patience</li>
+          <li>Resilience</li>
+        </ul>
+      </li>
+      <li>
+        What I enjoy most about the sport
+        <ul>
+          <li>The challenge of competition</li>
+          <li>The process of training and improving</li>
+          <li>The chance to inspire younger players</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+
+  <div class="image-box">
+    <h2>Tennis Image</h2>
+    <img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&w=1200&q=80" alt="Tennis court with racket and ball">
+    <p class="caption-text">
+      Tennis is a sport that demands focus, preparation, and consistency on every point.
+    </p>
+  </div>
+
+  <div class="content-box" id="video-section">
+    <h2>Featured Tennis Video</h2>
+    <p>
+      This video reflects the intensity, speed, and mentality that make tennis one of the most demanding and rewarding sports.
+    </p>
+    <iframe width="560" height="315"
+      src="https://www.youtube.com/embed/tfA8q6s3CJs"
+      title="Tennis YouTube video"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <div class="tableau-box" id="tableau-section">
+    <h2>Interactive Tableau Visualization</h2>
+    <p>
+      Below is a live Tableau graph embedded directly into the page.
+    </p>
+
+    <div class='tableauPlaceholder' id='viz1744210000000' style='position: relative'>
+      <noscript>
+        <a href='#'>
+          <img alt='Tableau Visualization'
+               src='https://public.tableau.com/static/images/Re/RegionalSampleWorkbook/College/1_rss.png'
+               style='border: none' />
+        </a>
+      </noscript>
+      <object class='tableauViz' style='display:none;'>
+        <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+        <param name='embed_code_version' value='3' />
+        <param name='site_root' value='' />
+        <param name='name' value='RegionalSampleWorkbook/College' />
+        <param name='tabs' value='no' />
+        <param name='toolbar' value='yes' />
+        <param name='showVizHome' value='no' />
+      </object>
+    </div>
+
+    <script type='text/javascript'>
+      var divElement = document.getElementById('viz1744210000000');
+      var vizElement = divElement.getElementsByTagName('object')[0];
+      vizElement.style.width = '100%';
+      vizElement.style.height = '700px';
+      var scriptElement = document.createElement('script');
+      scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+      vizElement.parentNode.insertBefore(scriptElement, vizElement);
+    </script>
+  </div>
+
+  <div class="footer-box">
+    <p><a href="#top">Back to Top</a></p>
+    <p>Created by Brennon Chow for my Web Development Final Project.</p>
+  </div>
+
+</body>
+</html>

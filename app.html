@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tennis Match Mindset App</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #d9f0ff, #ffffff);
+      color: #1d2a35;
+    }
+
+    .app-container {
+      max-width: 800px;
+      margin: 60px auto;
+      background-color: white;
+      padding: 40px;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+      text-align: center;
+    }
+
+    h1 {
+      color: #0d3b66;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .button-row {
+      margin-top: 25px;
+    }
+
+    button {
+      background-color: #0d3b66;
+      color: white;
+      border: none;
+      padding: 14px 20px;
+      margin: 8px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #145a96;
+      transform: translateY(-2px);
+    }
+
+    #output {
+      margin-top: 30px;
+      padding: 20px;
+      min-height: 80px;
+      background-color: #f4f9fc;
+      border-left: 6px solid #3aaed8;
+      border-radius: 8px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 30px;
+      text-decoration: none;
+      color: #0d3b66;
+      font-weight: bold;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="app-container">
+    <h1>Tennis Match Mindset App</h1>
+    <p>
+      This app gives a quick mental reset based on how your match is going. Click the option that best fits your current situation.
+    </p>
+
+    <div class="button-row">
+      <button onclick="showMessage('nervous')">I'm Nervous</button>
+      <button onclick="showMessage('losing')">I'm Losing</button>
+      <button onclick="showMessage('close')">It's a Close Match</button>
+      <button onclick="showMessage('winning')">I'm Winning</button>
+    </div>
+
+    <div id="output">Your message will appear here.</div>
+
+    <a class="back-link" href="scratch.html">Back to Scratch Page</a>
+  </div>
+
+  <script>
+    function showMessage(state) {
+      let message = "";
+
+      if (state === "nervous") {
+        message = "Slow down, breathe, and trust your preparation. Focus only on the next point.";
+      } else if (state === "losing") {
+        message = "Stay composed. Matches can change quickly. Compete one point at a time and keep your level steady.";
+      } else if (state === "close") {
+        message = "Discipline wins tight matches. Play high-percentage tennis and make your opponent earn every point.";
+      } else if (state === "winning") {
+        message = "Stay locked in and keep pressing. Confidence is good, but focus is what closes out matches.";
+      }
+
+      document.getElementById("output").innerText = message;
+    }
+  </script>
+
+</body>
+</html>
